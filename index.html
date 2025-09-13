@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookLynn</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@100..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1 class="index">BookLynn</h1>
+
+    <div id="box">
+    <div class="box-container">
+        <h2>Rich Dad poor Dad</h2>
+        <h4>Robert</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat nemo hic nobis. Delectus, est. Vel molestias magnam voluptas! Itaque unde eveniet voluptatem molestias fugit, voluptas dolores beatae ratione repellendus laborum, magni inventore quos ex qui optio quas excepturi maiores corporis earum architecto nulla adipisci laudantium asperiores? Sint, numquam? Minus, illum.</p>
+        <button onclick="canxel(event)">Delete</button>
+    </div>    
+    </div>
+    
+    <div class="overlay"></div>
+    
+    <div class="popup">
+        <h2>Add Book</h2>
+    <form>
+        <input type="text" placeholder="Book Title" id="booktitle-input">
+        <input type="text" placeholder="Book Author" id="bookauthor-input">
+        <textarea placeholder="Short description" id="description"></textarea>
+        <button id="addpopup">Add</button>
+        <button id="cancelpopup">Cancel</button>
+    </form>
+</div>
+    
+    <button class="plus" id="addpopupbutton">+</button>
+
+
+    <script src="index.js"></script>
+</body>
+</html>
